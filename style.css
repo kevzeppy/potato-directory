@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:#1d1d1f;background:#f6f6f4}
+header,main,footer{max-width:880px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.25rem;margin-top:2em}
+a{color:#0b5cad}
+.crumb{font-size:.9rem}
+.intro{font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0;padding:0;list-style:none}
+.card{background:#fff;border:1px solid #e2e2de;border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:1.08rem}
+.card .area{color:#555;font-size:.92rem;margin:0 0 6px}
+.card p{margin:.35em 0;font-size:.95rem}
+.card .src{font-size:.85rem;color:#555}
+.tag{display:inline-block;font-size:.75rem;background:#eef3ea;border:1px solid #d6e2cf;border-radius:999px;padding:1px 8px;margin-bottom:4px}
+.note{background:#fffbe8;border:1px solid #efe2a6;border-radius:8px;padding:10px 14px;font-size:.93rem}
+footer{font-size:.85rem;color:#555;border-top:1px solid #ddd;margin-top:36px;padding-top:14px;padding-bottom:40px}
