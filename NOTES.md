@@ -10,6 +10,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-11-28: Staying in this niche. Tonight's scan turned up Bills-bar posts (DC, Charlotte, Phoenix, Tampa, San Diego) and more Steelers-in-Charlotte posts. No stronger niche showed up.
 
+2026-11-29: Staying in this niche. Tonight's best signal is r/phoenix's annual hand-built list of bars by out-of-state team (363 points, 181 comments). People are already making this directory by hand in a Reddit post every year.
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -19,6 +21,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-11-27 | nfl/packers-bars-new-york.html | 7 |
 | 2026-11-28 | nfl/bills-bars-washington-dc.html | 5 |
 | 2026-11-28 | nfl/steelers-bars-charlotte.html | 3 |
+| 2026-11-29 | nfl/bills-bars-phoenix.html | 6 |
+| 2026-11-29 | nfl/packers-bars-phoenix.html | 8 |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -31,6 +35,12 @@ Dropped or held back during research (2026-11-28):
 - DC Bills: Proper 21K (2001-2033 K St NW), the official Washington DC Bills Backers home, **closed mid-November 2026** (Eater DC, Nov 24, 2026: https://dc.eater.com/dc-restaurant-closings/169753/dc-restaurants-closed-november-2026). The Bills Backers map and Distant Fan still list it. Haven't found where the DC Backers moved; recheck. Problem Child, Navy Yard (dmvhappyhours calls it a Bills bar, but its Pulse event list shows "Steelers Sundays"; possible Steelers DC candidate). Grevey's (a fan says it closed). Anchor Bar, Leesburg (one fan mention).
 - Charlotte Steelers: NC Tavern, 8225 University City Blvd (Steel Aftermath club address on the Steelers map, but now listed as a Cowboys/Giants bar). Crossroads, Fort Mill SC (one Reddit mention of a watch party). 12th Man Sports Pub is the old name of Carolina Steel (same bar, not a separate listing).
 - Next city ideas: Bills in Charlotte (11 official Bills Backers chapters on the Bills map via Distant Fan: Tavern on the Tracks, The Horseshoe, Impact Golf Lounge, etc.), Bills in Phoenix (Bonfire Chandler), Bills in Tampa, Lions in Southern California (Tavern on Main).
+
+Dropped or held back during research (2026-11-29):
+- Phoenix Bills: Dirtbag's, 4801 E Indian School Rd (Bills Backers PHX home on the Bills chapter map, but r/phoenix calls it an Arizona Wildcats bar). The HUB (Mesa), Santisi Brothers, ToScany's, The Pot: r/phoenix only, not checked yet.
+- Phoenix Packers: Booty's (Surprise, Goodyear), CK's Tavern, Fuzzy's (Peoria), The District (Scottsdale), The Vine (Tempe), D.T.C. (Chandler): on the official finder but not cross-checked yet. 92nd Street Cafe is now "92 Drinks + Eats" (same address); listed under the new name.
+- Lions in LA (next idea): Tavern on Main, Santa Monica (2907 Main St; its own site calls it "the home for Detroit sports in Los Angeles") and Drugstore Cowboy, Silver Lake (LA Mag, Sep 2026) check out. 2nd Home Sports puts "Tavern on Main" at 123 Main St, El Segundo, which looks like a mix-up with the Santa Monica bar. Hyperion Public and Project Barley each have only one aggregator mention.
+- Next city ideas: Lions in LA, Lions in Phoenix, Browns or Bears in Phoenix (all on the r/phoenix list), Bills in Charlotte.
 
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
@@ -55,3 +65,7 @@ Dropped or held back during research (2026-11-28):
   - X: "Watching at Exiles, Bills bar in DC" (Nov 22, 2026) https://x.com/KingAlanI/status/2124588075267325962 ; "I go to a Buffalo Bills bar in DC" (Nov 26, 2026) https://x.com/DESTINYARRIVAL1/status/2125774467351654741 ; Charlotte fans "ubering to a Bills Backers bar" (Nov 15, 2026) https://x.com/Sarah315er/status/2121969056035057783 ; "Bills Backers are at Bonfire - Chandler every Sunday" (Phoenix, Nov 10, 2026) https://x.com/mafiamavbills/status/2120304640566898934 ; "if there's a Chiefs bar in Chicago I will find it" (Nov 22, 2026) https://x.com/rueby_V/status/2124525514949865978
   - r/Charlotte, "NFL team bars" (Sep 10, 2026; 22 comments): "Any official (or unofficial) bars for specific NFL team fans?" https://www.reddit.com/r/Charlotte/comments/1wcxtln/nfl_team_bars/ ; r/Charlotte, "Early nfl game on Sunday" (Oct 25, 2026), a Steelers fan asks if Dilworth is open https://www.reddit.com/r/Charlotte/comments/1xerwf4/early_nfl_game_on_sunday/
   - Note: Reddit's JSON search blocks requests from the box; used web search and the thread pages instead.
+- 2026-11-29 best signal: r/phoenix, "Annual list of Phoenix valley Sports bars and their out of state team followings" (Oct 14, 2026; 363 points, 181 comments). The poster rebuilds it by hand every year and asks for corrections because bars close and teams move. That is this directory, done by hand in a Reddit post. https://www.reddit.com/r/phoenix/comments/1x5vd5b/annual_list_of_phoenix_valley_sports_bars_and/
+  - r/Denver, "2026 Denver NFL Bars: Where To Watch With Fellow Fans" (Sep 4, 2026; 133 points, 139 comments), the same yearly by-hand list ("a lot of closures over the last year"). https://www.reddit.com/r/Denver/comments/1w77zdl/2026_denver_nfl_bars_where_to_watch_with_fellow/
+  - X: "the sweetest Lions bar in Southern California" (Tavern on Main, Santa Monica; Nov 26, 2026; 1.8K views) https://x.com/LionsFreak/status/2125779975160918195 ; "local Lions bar - Haymaker - in Austin" (Nov 26, 2026) https://x.com/TexasFancyBoots/status/2126015310985634158 ; "At a Bears bar in Brooklyn" (Nov 26, 2026) https://x.com/ChiBerk96/status/2126016487819534381 ; a Rocky Mount, VA restaurant owner "trying to be a Steelers bar on Sundays" (Nov 29, 2026), a possible future bar-side listing lead https://x.com/TXCowboyChris/status/2127159934038978729
+  - Competitor note: Distant Fan (distantfan.com) has team x city pages for nearly every Bills/Lions/Packers city, with inKind referral links. Our edge has to be cross-checked, cleaned-up lists (closures, renamed bars, wrong addresses).
