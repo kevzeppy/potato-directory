@@ -14,6 +14,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-11-30: Staying in this niche. Tonight's best signal is r/AskLosAngeles, "NFL Team Bars of LA - Need Help?" (56 points, 73 comments), another crowdsourced team-bar list, and its Lions pick is already disputed in the comments. X was quiet tonight: no stronger niche.
 
+2026-12-03: Staying in this niche. Tonight's best signal is an X post, "Why is there a Bills bar at Fenway?" (13.8K views), whose replies turn into a crowdsourced list of Boston team bars (Bears, Eagles, Bills). The r/bullcity "Buffalo Bills Bars??" thread (34 comments) is the Reddit match. No clearly stronger boring niche showed up. (No runs were logged Dec 1-2.)
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -27,6 +29,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-11-29 | nfl/packers-bars-phoenix.html | 8 |
 | 2026-11-30 | nfl/bills-bars-charlotte.html | 10 |
 | 2026-11-30 | nfl/lions-bars-los-angeles.html | 2 (thin: only two LA Lions bars could be verified; see dropped list) |
+| 2026-12-03 | nfl/bills-bars-raleigh-durham.html | 7 |
+| 2026-12-03 | nfl/bills-bars-tampa.html | 7 |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -52,6 +56,12 @@ Dropped or held back during research (2026-11-30):
 - Drugstore Cowboy is also the Silver Lake Bills Backers home on the Bills map. It's listed on the Lions page with that note, and it's a candidate for a future "Bills bars in Los Angeles" page.
 - Next city ideas: Bills in LA / SoCal (Distant Fan shows 8 Bills spots in Huntington Beach alone), Bills in Raleigh-Durham (7 chapters: Buffalo Brothers Cary and Capital Blvd, etc.), Bills in Tampa, Lions in Phoenix, Bears or Browns in Phoenix.
 
+Dropped or held back during research (2026-12-03):
+- Raleigh-Durham Bills: Walley's Tavern (This Is Raleigh, Sep 2026, says 1110 Kentworth Dr, Holly Springs; a Jan 2026 r/bullcity comment says "Walley's Tavern in Wake Forest"; its site returned a 500 error tonight; held until the hosting location is confirmed). Amedeo's, 3905 Western Blvd ("Bills Backers of North Raleigh" on BillsFans, but not on the current Bills map). The House in RTP (a fan says its Backers group disbanded). Upper Deck, Cary, and Bleachers Sports Bar, Franklinton (one Reddit mention each). Bralie's 2 on Hillsborough Rd (fans say go to the original on Carpenter Fletcher instead). Buffalo Brothers Garner, Wake Forest and Lake Boone Trail locations (not chapter homes). Distant Fan labels the Capital Blvd chapter "Deaf/CODA Buffalo Bills Backers"; BillsFans and This Is Raleigh call it the Raleigh-Durham Bills Backers. The page mentions both.
+- Tampa Bills: Prime Time, Carrollwood (only in search-engine summaries, no primary source). JF Kicks, Valrico (Distant Fan lists it only through an Ohio State alumni listing). 1983, South Tampa (shows every game on request, but it's not a Bills bar).
+- LA Bills (held, thin): Busby's West, Santa Monica (losangelesbillsbackers.org: "The LABB meet at Busby's West"; its own site says it's open for Bills-Broncos on Christmas Day), Baja Sharkeez, Hermosa Beach (South Bay L.A. Bills Backers; watch parties through Jan 3), and Drugstore Cowboy, Silver Lake (Silver Lake Bills Backers) all check out. That's only 3. Ye Rustic Inn, Hollywood (r/AskLosAngeles only) and Pawn Shop LA (an owner submission on Distant Fan) aren't verified. Better as a "Bills bars in Southern California" page with the Huntington Beach spots (Distant Fan: 8).
+- Next city ideas: Bills in SoCal (LA + Huntington Beach), Bills/Bears/Eagles in Boston (the Fenway X thread names The Bleacher Bar, The Harp, The Point, Scores, White Bull), Lions in Phoenix, Bears or Browns in Phoenix, Bills in Sarasota (9 on Distant Fan).
+
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
 | --- | --- | --- | --- |
@@ -64,6 +74,10 @@ Dropped or held back during research (2026-11-30):
 | 2026-11-29 | inKind (restaurant credit referrals; Distant Fan uses its referral links on bar listings) | No public affiliate or publisher email. inkind.com lists only support@ and compliance@; impact@inkind.com is for its "Impact" program, not affiliates. Referrals and the Ambassador Program run in the inKind app, per inkind.com/terms. | Not drafted. Sign up in the app after launch if wanted. |
 | 2026-11-30 | StubHub North America Affiliate Program (Partnerize) | affiliates@stubhub.com (from stubhub.com/affiliates: "For more information on this program, reach out to affiliates@stubhub.com") | Draft prepared, awaiting Kevin's approval. Signup itself runs through Partnerize. |
 | 2026-11-30 | Ticketmaster Global Affiliate Program (Impact) | No affiliate email on Ticketmaster's own pages. developer.ticketmaster.com/partners/distribution-partners/affiliate-sign-up/ says to apply through Impact (Marketplace -> Brands -> "Ticketmaster"). The only addresses there are for the developer portal and Nexus. A third-party plugin forum gives "affiliatepartners@ticketmaster.com," which isn't verified. | Not drafted. Apply through Impact after launch. |
+| 2026-12-03 | YouTube TV / NFL Sunday Ticket | No affiliate program. YouTube TV has only a subscriber referral program (bill credits, no commercial use). | Not drafted. |
+| 2026-12-03 | DIRECTV / DIRECTV Stream | No affiliate email on directv.com. directv.com/affiliates/ is a sales landing page; the program runs through CJ/FlexOffers per third-party directories, and the "dtv@direc.tv" address appears only on a third-party directory. | Not drafted. Email not verified. Apply through CJ after launch. |
+| 2026-12-03 | Gametime | No public affiliate page or email on gametime.co (only a consumer share-code program). Third-party networks (FlexOffers, Takeads) list it, and the only "contact" found was a staffer's address on a people-search site. | Not drafted. Not a first-party contact. |
+| 2026-12-03 | Note | No outreach drafts tonight: none of the remaining candidates (YouTube TV, DIRECTV, Gametime, ESPN+) has a verified first-party partner email. Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub. | |
 
 ## Nightly scan signals
 - 2026-11-26 best signal: r/steelers, "Steelers Bars in the Dallas area?" (Sep 7, 2026). A new arrival asks where to watch; the answers are spread across Austin Avenue, SteelersBar.com (which gave a wrong Dallas listing), and the Steelers.com fan-club map. That gap is the directory's whole pitch. https://www.reddit.com/r/steelers/comments/1w9vnfl/steelers_bars_in_the_dallas_area/
@@ -86,3 +100,9 @@ Dropped or held back during research (2026-11-30):
   - r/Charlotte, "Buffalo Bills bar that is dog friendly?" (Sep 27, 2026): a Bills fan wants a sound-on Bills bar other than Tavern on the Tracks ("too much chaos") https://www.reddit.com/r/Charlotte/comments/1wrl83l/buffalo_bills_bar_that_is_dog_friendly/ ; r/Charlotte, "Buffalo Bills Bar" (Sep 16, 2025; the poster found a recommended bar had closed) https://www.reddit.com/r/Charlotte/comments/1nipbd9/buffalo_bills_bar/
   - X: "Was watching Bills games at backers bar in Charlotte 20+ years ago. Always packed" (Nov 16, 2026; 48 likes, 2.5K views) https://x.com/814_stick/status/2122291363899150414 ; "At the Bills Bar in SD last night" (San Diego, Nov 27, 2026; 778 views) https://x.com/KappaSwizZzot/status/2126399196387496004 ; "Accidentally set up shop at a Giants bar" (Phoenix, Nov 29, 2026; 1K views) https://x.com/BumpSports/status/2127107539414507577
   - X search was thin tonight: mostly game chatter, with no fresh "where do I watch X in Y" asks since Nov 28.
+- 2026-12-03 best signal: X, "Why is there a Bills bar at Fenway?" (@Pete_Collins_, Dec 2, 2026; 87 likes, 13.8K views). The replies turn into a crowdsourced Boston team-bar list: "Boston also has a Chicago Bears bar (The Point) a Philly Eagles bar (Scores & White Bull) and also another Bills bar"; "The Harp by the Boston Garden is a big Bills bar"; "Pretty sure the Harp is a Bills bar too (or at least was 10 years ago)". Same stale, scattered answers this directory fixes. https://x.com/Pete_Collins_/status/2128192896822333841
+  - X: "Find a Bills bar. They're in Asheville, Charlotte, Raleigh and Wilmington" (Dec 1, 2026) https://x.com/919BillsFan/status/2127803227542274539 ; "works at the only Bears bar in Omaha" (Dec 3, 2026) https://x.com/PatMayne731/status/2128550269340528850 ; Dilworth (Charlotte) "considered a Steelers bar" (Dec 2, 2026; 198 views) https://x.com/JessMarie1359/status/2128240073581744274
+  - r/bullcity, "Buffalo Bills Bars??" (Sep 27, 2026; 34 comments): "I'm aware of the Raleigh Bills bar.. wondering if there's an official/unofficial one in Durham??" The answers split across Bralie's, Gizmo (a new Backers bar) and Buffalo Brothers, and one asks "Not sure how up to date that is" about the Backers list. https://www.reddit.com/r/bullcity/comments/1wrizgr/buffalo_bills_bars/ ; r/bullcity, "Where is Bills Mafia watching the game?" (Jan 17, 2026) https://www.reddit.com/r/bullcity/comments/1qffoc7/where_is_bills_mafia_watching_the_game/
+  - r/tampa, "NFL Fan Bars 2026" (Sep 2026): a bar-events app (Barzo) is crowdsourcing team-bar lists for Tampa Bay. A possible competitor or partner. https://www.reddit.com/r/tampa/comments/1w6903p/nfl_fan_bars_2026/
+  - Competitor note: Watch Party Radar (watchpartyradar.com/nfl/<city>/) and Suumer now publish team-bar and watch-party lists by city too.
+  - Reddit's JSON search is still blocked from the box; used web search and the thread pages.
