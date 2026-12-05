@@ -16,6 +16,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-12-03: Staying in this niche. Tonight's best signal is an X post, "Why is there a Bills bar at Fenway?" (13.8K views), whose replies turn into a crowdsourced list of Boston team bars (Bears, Eagles, Bills). The r/bullcity "Buffalo Bills Bars??" thread (34 comments) is the Reddit match. No clearly stronger boring niche showed up. (No runs were logged Dec 1-2.)
 
+2026-12-04: Staying in this niche. Tonight's best signal is r/boston's "It's time for a new list of sports bars and their respective out-of-town teams [Fall 2026 Edition]" (285 points, 143 comments). The poster rebuilt a two-year-old list because "Google's AI is probably directly quoting that thread," and the top comment (71 points) says the listed Steelers bar closed years ago. That's the stale-list problem this directory fixes, and it follows the Dec 3 Fenway thread on X. X was quiet tonight. First multi-team city page shipped (Boston).
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -31,6 +33,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-11-30 | nfl/lions-bars-los-angeles.html | 2 (thin: only two LA Lions bars could be verified; see dropped list) |
 | 2026-12-03 | nfl/bills-bars-raleigh-durham.html | 7 |
 | 2026-12-03 | nfl/bills-bars-tampa.html | 7 |
+| 2026-12-04 | nfl/team-bars-boston.html | 13 bars, 10 teams (first multi-team city page) |
+| 2026-12-04 | nfl/packers-bars-san-diego.html | 8 |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -62,6 +66,11 @@ Dropped or held back during research (2026-12-03):
 - LA Bills (held, thin): Busby's West, Santa Monica (losangelesbillsbackers.org: "The LABB meet at Busby's West"; its own site says it's open for Bills-Broncos on Christmas Day), Baja Sharkeez, Hermosa Beach (South Bay L.A. Bills Backers; watch parties through Jan 3), and Drugstore Cowboy, Silver Lake (Silver Lake Bills Backers) all check out. That's only 3. Ye Rustic Inn, Hollywood (r/AskLosAngeles only) and Pawn Shop LA (an owner submission on Distant Fan) aren't verified. Better as a "Bills bars in Southern California" page with the Huntington Beach spots (Distant Fan: 8).
 - Next city ideas: Bills in SoCal (LA + Huntington Beach), Bills/Bears/Eagles in Boston (the Fenway X thread names The Bleacher Bar, The Harp, The Point, Scores, White Bull), Lions in Phoenix, Bears or Browns in Phoenix, Bills in Sarasota (9 on Distant Fan).
 
+Dropped or held back during research (2026-12-04):
+- Boston: The White Bull Tavern, 1 Union St (the Eagles' old home; phillyfansbos.com says the club is at Scores now). Tavern in the Square, Allston (the r/boston list's Steelers pick; closed per the top comment; Yinz in Boston uses Warehouse). Josephine Pizza, Somerville, and Buffalo Wild Wings, Nashua (Chiefs, Reddit wiki only). The Greatest Bar (Giants), MJ O'Connor's (Browns), Blackmoor (Chargers), 4th Wall (Bengals), Teddy's on the Hill (Saints), SideBar (Lions, "2024 season"): r/boston list only, not cross-checked. Hurricane's at the Garden is the r/boston Jets pick, but Axios and 2nd Home Sports put the Boston Jets Club at Tap 151; Hurricane's is listed as the 49ers Faithful of Boston home instead. almacantina.com shows "Coming Soon"; Alma Cantina's real site is alma-cantina.com.
+- San Diego Packers: El Prez, 4190 Mission Blvd (still on the SoCal Packer Backers list, but **permanently closed** per GameWatch; the space is now The Beverly). Hooleys Public House, Grossmont Center, La Mesa (on the SoCal Packer Backers list, but hooleys.com now shows only Rancho San Diego). The Local / Timestead / Infinite Bar & Grille are one bar at 1065 Fourth Ave (renamed Oct 27, 2026; SanDiegoVille reports ownership questions; listed with a call-ahead note). Riptides PB, Flamingo Deck (listed for other teams).
+- Next city ideas: more multi-team city pages (Denver from the r/Denver yearly list, San Francisco from the r/AskSF mega thread, 122 points), Bills in San Diego (PB Local, The Mixer, Patrick's), Bills in SoCal, Lions in Phoenix. Upcoming hook: Bills at Packers, Sun Dec 13 (SNF), and Bears at Bills, Sat Dec 19.
+
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
 | --- | --- | --- | --- |
@@ -78,6 +87,7 @@ Dropped or held back during research (2026-12-03):
 | 2026-12-03 | DIRECTV / DIRECTV Stream | No affiliate email on directv.com. directv.com/affiliates/ is a sales landing page; the program runs through CJ/FlexOffers per third-party directories, and the "dtv@direc.tv" address appears only on a third-party directory. | Not drafted. Email not verified. Apply through CJ after launch. |
 | 2026-12-03 | Gametime | No public affiliate page or email on gametime.co (only a consumer share-code program). Third-party networks (FlexOffers, Takeads) list it, and the only "contact" found was a staffer's address on a people-search site. | Not drafted. Not a first-party contact. |
 | 2026-12-03 | Note | No outreach drafts tonight: none of the remaining candidates (YouTube TV, DIRECTV, Gametime, ESPN+) has a verified first-party partner email. Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub. | |
+| 2026-12-04 | BreakingT (Refersion; 10% of sales, 30-day window, per breakingt.refersion.com) | contact@breakingt.com (shown on breakingt.com/pages/become-a-breaker, the affiliate page, and the contact page) | Draft prepared, awaiting Kevin's approval. Signup itself runs through Refersion. BreakingT sells NFLPA player tees, so it fits the fan-bar pages. |
 
 ## Nightly scan signals
 - 2026-11-26 best signal: r/steelers, "Steelers Bars in the Dallas area?" (Sep 7, 2026). A new arrival asks where to watch; the answers are spread across Austin Avenue, SteelersBar.com (which gave a wrong Dallas listing), and the Steelers.com fan-club map. That gap is the directory's whole pitch. https://www.reddit.com/r/steelers/comments/1w9vnfl/steelers_bars_in_the_dallas_area/
@@ -106,3 +116,9 @@ Dropped or held back during research (2026-12-03):
   - r/tampa, "NFL Fan Bars 2026" (Sep 2026): a bar-events app (Barzo) is crowdsourcing team-bar lists for Tampa Bay. A possible competitor or partner. https://www.reddit.com/r/tampa/comments/1w6903p/nfl_fan_bars_2026/
   - Competitor note: Watch Party Radar (watchpartyradar.com/nfl/<city>/) and Suumer now publish team-bar and watch-party lists by city too.
   - Reddit's JSON search is still blocked from the box; used web search and the thread pages.
+- 2026-12-04 best signal: r/boston, "It's time for a new list of sports bars and their respective out-of-town teams [Fall 2026 Edition]" (Sep 11, 2026; 285 points, 143 comments). The poster rebuilt a two-year-old list because "Google's AI is probably directly quoting that thread," and the top comment (71 points) is "Tavern In The Square Allston closed several years ago," about the listed Steelers bar. https://www.reddit.com/r/boston/comments/1wdkgjs/its_time_for_a_new_list_of_sports_bars_and_their/
+  - Axios Boston, "Behind enemy lines: NFL fans find their people in Boston" (Nov 12, 2026), a press version of the same list. https://www.axios.com/local/boston/2026/11/12/boston-sports-bars-out-of-town-nfl-fans
+  - r/AskSF, "NFL Team Bars of San Francisco (Mega Thread)" (Sep 4, 2026; 122 points, 146 comments), with Packers, Bears, Lions, Steelers and Bills still "TBD" in the OP. https://www.reddit.com/r/AskSF/comments/1w79vwi/nfl_team_bars_of_san_francisco_mega_thread/
+  - r/buffalobills, "watch in san diego" (Oct 18, 2026): "Can anyone recommend somewhere in san diego that will show today's game?" https://www.reddit.com/r/buffalobills/comments/1x97oun/watch_in_san_diego/
+  - X was quiet: mostly more replies to the Dec 2 Fenway thread, plus "Stumbled onto a Chiefs bar in Toledo, OH" (Dec 4) https://x.com/CasaAmorCaptain/status/2128682887427895615 . Off-niche: "is there a list of which metra stations have bathrooms" (Dec 4; 27 likes) https://x.com/amazonmilkfrog/status/2128891767336636541
+  - Reddit's JSON search still returns 403 from the box; used web search and thread pages.
