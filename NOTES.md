@@ -18,6 +18,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-12-04: Staying in this niche. Tonight's best signal is r/boston's "It's time for a new list of sports bars and their respective out-of-town teams [Fall 2026 Edition]" (285 points, 143 comments). The poster rebuilt a two-year-old list because "Google's AI is probably directly quoting that thread," and the top comment (71 points) says the listed Steelers bar closed years ago. That's the stale-list problem this directory fixes, and it follows the Dec 3 Fenway thread on X. X was quiet tonight. First multi-team city page shipped (Boston).
 
+2026-12-05: Staying in this niche. Tonight's best signal is r/wichita, "Where to watch the packers games" (about a month old when checked): a Wisconsin transplant says coworkers all "know a spot" for their teams and asks where Packers fans meet. That is the exact query this directory answers. The research also turned up stale data on a competitor: Distant Fan still lists The Mixer (Liberty Station) as the Point Loma Bills Backers bar, but it closed in October 2026. X was quiet tonight. Shipped two SoCal Bills pages ahead of Bills at Packers (Sun Dec 13) and Bears at Bills (Sat Dec 19).
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -35,6 +37,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-12-03 | nfl/bills-bars-tampa.html | 7 |
 | 2026-12-04 | nfl/team-bars-boston.html | 13 bars, 10 teams (first multi-team city page) |
 | 2026-12-04 | nfl/packers-bars-san-diego.html | 8 |
+| 2026-12-05 | nfl/bills-bars-san-diego.html | 4 |
+| 2026-12-05 | nfl/bills-bars-los-angeles.html | 5 (LA + Orange County) |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -71,6 +75,12 @@ Dropped or held back during research (2026-12-04):
 - San Diego Packers: El Prez, 4190 Mission Blvd (still on the SoCal Packer Backers list, but **permanently closed** per GameWatch; the space is now The Beverly). Hooleys Public House, Grossmont Center, La Mesa (on the SoCal Packer Backers list, but hooleys.com now shows only Rancho San Diego). The Local / Timestead / Infinite Bar & Grille are one bar at 1065 Fourth Ave (renamed Oct 27, 2026; SanDiegoVille reports ownership questions; listed with a call-ahead note). Riptides PB, Flamingo Deck (listed for other teams).
 - Next city ideas: more multi-team city pages (Denver from the r/Denver yearly list, San Francisco from the r/AskSF mega thread, 122 points), Bills in San Diego (PB Local, The Mixer, Patrick's), Bills in SoCal, Lions in Phoenix. Upcoming hook: Bills at Packers, Sun Dec 13 (SNF), and Bears at Bills, Sat Dec 19.
 
+Dropped or held back during research (2026-12-05):
+- San Diego Bills: The Mixer, 2750 Dewey Rd, Liberty Station (Point Loma Bills Backers on Distant Fan/SDFC pub list, but **closed abruptly Oct 2026** per SanDiegoVille, https://www.sandiegoville.com/2026/10/the-mixer-abruptly-closes-in-san-diegos.html ; the Point Loma chapter lists Long Story Irish Pub). Pacific Beach Alehouse (Times of San Diego 2025 only; the Backers club now points to PB Local). Dirty Birds, OB (one Reddit mention).
+- LA/OC Bills: Rude Dog Bar & Grill, Covina (LA Mafiosos Bills Backers on the 2025 Bills Fans list only; bar open, no 2026 watch-party source). Dana Point chapter conflict: Bills Fans lists Pepi's Sports Bar and Grill (Capistrano Beach); the official map (via Distant Fan) lists The Point Restaurant and Sports Bar. Held both. Buffalo Wild Wings x5 (SoCal Mafia on the official map; chain stores). Pawn Shop LA (owner-submitted on Distant Fan only).
+- More California chapter bars on the Bills Fans list for future pages: The Twist on Main (Ventura), Uncle Bob's (Temecula), Big Rock Pub (Indio), North Star Cafe (SF), Kick N Mule (West Sacramento).
+- Next city ideas: Packers in Wichita (tonight's signal), Bears in Long Beach (r/longbeach), multi-team Denver and San Francisco pages.
+
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
 | --- | --- | --- | --- |
@@ -88,6 +98,7 @@ Dropped or held back during research (2026-12-04):
 | 2026-12-03 | Gametime | No public affiliate page or email on gametime.co (only a consumer share-code program). Third-party networks (FlexOffers, Takeads) list it, and the only "contact" found was a staffer's address on a people-search site. | Not drafted. Not a first-party contact. |
 | 2026-12-03 | Note | No outreach drafts tonight: none of the remaining candidates (YouTube TV, DIRECTV, Gametime, ESPN+) has a verified first-party partner email. Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub. | |
 | 2026-12-04 | BreakingT (Refersion; 10% of sales, 30-day window, per breakingt.refersion.com) | contact@breakingt.com (shown on breakingt.com/pages/become-a-breaker, the affiliate page, and the contact page) | Draft prepared, awaiting Kevin's approval. Signup itself runs through Refersion. BreakingT sells NFLPA player tees, so it fits the fan-bar pages. |
+| 2026-12-05 | Note | No new outreach drafts tonight (optional step skipped). Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub, BreakingT. | |
 
 ## Nightly scan signals
 - 2026-11-26 best signal: r/steelers, "Steelers Bars in the Dallas area?" (Sep 7, 2026). A new arrival asks where to watch; the answers are spread across Austin Avenue, SteelersBar.com (which gave a wrong Dallas listing), and the Steelers.com fan-club map. That gap is the directory's whole pitch. https://www.reddit.com/r/steelers/comments/1w9vnfl/steelers_bars_in_the_dallas_area/
@@ -122,3 +133,8 @@ Dropped or held back during research (2026-12-04):
   - r/buffalobills, "watch in san diego" (Oct 18, 2026): "Can anyone recommend somewhere in san diego that will show today's game?" https://www.reddit.com/r/buffalobills/comments/1x97oun/watch_in_san_diego/
   - X was quiet: mostly more replies to the Dec 2 Fenway thread, plus "Stumbled onto a Chiefs bar in Toledo, OH" (Dec 4) https://x.com/CasaAmorCaptain/status/2128682887427895615 . Off-niche: "is there a list of which metra stations have bathrooms" (Dec 4; 27 likes) https://x.com/amazonmilkfrog/status/2128891767336636541
   - Reddit's JSON search still returns 403 from the box; used web search and thread pages.
+- 2026-12-05 best signal: r/wichita, "Where to watch the packers games" (about a month old when checked): "I recently moved to Wichita, KS from Wisconsin. I have quite a few coworkers that 'know a spot' where fans of their teams get together... Is there a spot where quite a few Packers fans get together?" https://www.reddit.com/r/wichita/comments/1xg7pm7/where_to_watch_the_packers_games/
+  - r/longbeach, "Bar to watch NFL Football at?" (Oct 1, 2026; 29 comments): "We're specifically looking for bars that rep certain teams." Answers: The Stache (Packers), Gallaghers (49ers), Shannon's on Pine (Eagles), Rbar (Bears, someone trying to start one). https://www.reddit.com/r/longbeach/comments/1wv2jly/bar_to_watch_nfl_football_at/
+  - r/SanDiegan, "Any bills bars in San Diego? Besides Patrick's in Gas lamp." (Jan 17, 2026; 12 comments) https://www.reddit.com/r/SanDiegan/comments/1qf0aur/any_bills_bars_in_san_diego_besides_patricks_in/
+  - Stale-data proof: The Mixer (Liberty Station) is still listed as a Bills Backers bar on Distant Fan, but closed Oct 2026 (r/sandiego, Oct 24, 2026: https://www.reddit.com/r/sandiego/comments/1xegd0q/the_mixer_at_liberty_station/ ).
+  - X was quiet: "Is there a Bears bar somewhere?" (Dec 5, 2026) https://x.com/JagornotP/status/2129265129829331212 ; "found the Eagles bar in Scottsdale" (Dec 5, 2026) https://x.com/totsology/status/2129438302508089684
