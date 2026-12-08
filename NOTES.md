@@ -22,6 +22,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-12-06: Staying in this niche. Tonight's best signal is a fresh X complaint (Dec 6), "If you ADVERTISE as a @packers sports bar, please ACTUALLY BE ONE! This place is NOT a @packers bar, it is a @BuffaloBills bar," which is the mislabeled-bar problem a checked list fixes. The Reddit-side match is a Steeler Nation Forum thread from a fan stuck in Las Vegas: "So far, Google is no help. The two places listed as Steelers bars are not doing it anymore." No clearly stronger boring niche showed up. Shipped two Packers pages (Denver, Las Vegas) ahead of Bills at Packers (Sun Dec 13).
 
+2026-12-07: Staying in this niche. Tonight's best signal is r/buffalobills, "Bills mafia in vegas" (Oct 14, 2026; 10 comments): a traveling fan asks "Where is everyone going/hanging out?" and the answers are split across Office Bar/Naked City, Moondoggies, Johnny Mac's ("maybe Johnny Mac's... can't remember the name") and one-off parties. The stale-list complaint showed up again on r/steelers for Denver: "I saw some posts but all seem to be a couple years old. Wasn't sure if they were all that reliable anymore." X was quiet (Bills, Bears and Steelers bar check-ins, no stronger boring niche). Shipped Bills in Las Vegas (Bills at Packers Dec 13, Bears at Bills Dec 19) and Steelers in Denver (Steelers at Jaguars Dec 14, Ravens at Steelers Dec 20).
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -43,6 +45,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-12-05 | nfl/bills-bars-los-angeles.html | 5 (LA + Orange County) |
 | 2026-12-06 | nfl/packers-bars-denver.html | 8 (all on the Packers Everywhere finder and the r/Denver 2026 list) |
 | 2026-12-06 | nfl/packers-bars-las-vegas.html | 5 |
+| 2026-12-07 | nfl/bills-bars-las-vegas.html | 4 (The Standard Tavern listed without a website: its site showed a hosting-suspended page) |
+| 2026-12-07 | nfl/steelers-bars-denver.html | 4 |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -92,6 +96,11 @@ Dropped or held back during research (2026-12-06):
 - Denver Packers: Bombshells, Squire Lounge, Malone's Clubhouse Grill (Arvada), The Angry Clover (Aurora, formerly McCarthy's), The Well at Bradford Junction (Conifer): on the official finder, not cross-checked. Pitchers (Aurora) and Tom's Watch Bar Denver: on the finder, but r/Denver lists them as Steelers and Broncos bars. Trailhead Taphouse (Golden), Green Mountain Brewing (Lakewood), Majestic Saloon: r/Denver only. Badger's Pub and Roxy on Broadway have no website found (listed without one).
 - Next city ideas: Las Vegas multi-team page, Bills in Las Vegas, Steelers in Denver (r/Denver names 7), Packers in West Palm Beach (tonight's X ask), Bills in Greenville SC (Moretti's, Mauldin, from tonight's X reply).
 
+Dropped or held back during research (2026-12-07):
+- Las Vegas Bills: The Bar on Warm Springs (only a Sep 2025 r/buffalobills comment says a southwest Backers group meets there). RedTail at Resorts World (one-night October takeover party, not a weekly spot). Johnny Mac's Water Street Tavern, 117 S Water St, Henderson (a fan wasn't sure it shows Bills games; only the Boulder Hwy bar is on the lists). The Standard Tavern is on the VegasChanges 2026/27 list and still shows as open 24 hours on map listings, but thestandardlv.com returned "Account Suspended" tonight: recheck that it is still hosting.
+- Denver Steelers: Hofbrau (Westminster), Pitchers (Aurora; also on the Packers finder) and JJ Madwell's (Conifer): r/Denver 2026 list only. Tom's Watch Bar McGregor Square has a "Best Steelers Bar in Denver" SEO page but shows every game (general sports bar). Distant Fan says no official Steelers fan club is listed for Denver; it notes Bender's is "also listed by Steeler Nation of North Denver."
+- Next city ideas: Bears in Washington DC (Union Pub, X Dec 6), Steelers in Portland (X Dec 6), Bills in Chicago (Rizzo's by Wrigley, X Dec 6), Packers in West Palm Beach, Bills in Greenville SC, Las Vegas multi-team page.
+
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
 | --- | --- | --- | --- |
@@ -111,6 +120,8 @@ Dropped or held back during research (2026-12-06):
 | 2026-12-04 | BreakingT (Refersion; 10% of sales, 30-day window, per breakingt.refersion.com) | contact@breakingt.com (shown on breakingt.com/pages/become-a-breaker, the affiliate page, and the contact page) | Draft prepared, awaiting Kevin's approval. Signup itself runs through Refersion. BreakingT sells NFLPA player tees, so it fits the fan-bar pages. |
 | 2026-12-05 | Note | No new outreach drafts tonight (optional step skipped). Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub, BreakingT. | |
 | 2026-12-06 | Note | No new outreach drafts tonight (optional step skipped; no new program with a verified first-party partner email). Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub, BreakingT. | |
+| 2026-12-07 | Homage (Impact; NFL licensed apparel) | Only contact found is a staff address on ContactOut (a people-search site), not on homage.com. | Not drafted. Email not first-party. Apply through Impact after launch. |
+| 2026-12-07 | Note | No new outreach drafts tonight. Checked Gmail drafts: Fubo, Fanatics, SeatGeek, StubHub, BreakingT are still waiting on Kevin. | |
 
 ## Nightly scan signals
 - 2026-11-26 best signal: r/steelers, "Steelers Bars in the Dallas area?" (Sep 7, 2026). A new arrival asks where to watch; the answers are spread across Austin Avenue, SteelersBar.com (which gave a wrong Dallas listing), and the Steelers.com fan-club map. That gap is the directory's whole pitch. https://www.reddit.com/r/steelers/comments/1w9vnfl/steelers_bars_in_the_dallas_area/
@@ -156,3 +167,8 @@ Dropped or held back during research (2026-12-06):
   - r/Denver, "2026 Denver NFL Bars: Where To Watch With Fellow Fans" (Sep 2026) used to cross-check the Denver Packers page (10 Packers bars named; 8 match the official finder). https://www.reddit.com/r/Denver/comments/1w77zdl/2026_denver_nfl_bars_where_to_watch_with_fellow/
   - Competitor note: RoamRecs (roamrecs.com/guide/las-vegas-nfl-bars-guide, Nov 2026) and Vegas Fans (vegasfans.com/events/) publish Las Vegas team-bar and watch-party lists.
   - Reddit's JSON search still returns 403 from the box (old.reddit thread pages too); used web search and the reddit.com thread page.
+- 2026-12-07 best signal: r/buffalobills, "Bills mafia in vegas" (Oct 14, 2026; 10 comments): "I'm on the hunt for the best place to hang out with other bills fans... Where is everyone going/hanging out?" Answers split across Office Bar/Naked City, Moondoggies, Johnny Mac's and one-off parties. https://www.reddit.com/r/buffalobills/comments/1x5wdcs/bills_mafia_in_vegas/
+  - r/steelers, "Places to watch in Denver" (Sep 14, 2025): "I saw some posts but all seem to be a couple years old. Wasn't sure if they were all that reliable anymore." https://www.reddit.com/r/steelers/comments/1nguze9/places_to_watch_in_denver/ ; r/Denver, "STEELERS FANS where can we watch the game?" (Sep 27, 2026; 13 comments) https://www.reddit.com/r/Denver/comments/1wrqq1c/steelers_fans_where_can_we_watch_the_game/
+  - X was quiet: "Union Pub Best Bears Bar in America" (DC, Dec 6, 2026) https://x.com/GregNosar/status/2129733448759644655 ; "the Steelers bar in Portland" (Dec 6, 2026) https://x.com/oshkosh2000/status/2129746276933894331 ; "At rizzo's across the street from wrigley field in Chicago. It is a buffalo bills bar" (Dec 6, 2026) https://x.com/JBDstarwars/status/2129716921931375088 . Generic "is there a list/directory" searches returned only off-niche or spam posts.
+  - Stale-data proof: The Standard Tavern (Bills, northwest Las Vegas) is on 2025 and 2026 team-bar lists, but its website showed "Account Suspended" on Dec 7.
+  - Competitor note: VegasChanges publishes a 2026/27 Las Vegas team-bar list (40+ bars, phone numbers, no sources).
