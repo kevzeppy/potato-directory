@@ -24,6 +24,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 
 2026-12-07: Staying in this niche. Tonight's best signal is r/buffalobills, "Bills mafia in vegas" (Oct 14, 2026; 10 comments): a traveling fan asks "Where is everyone going/hanging out?" and the answers are split across Office Bar/Naked City, Moondoggies, Johnny Mac's ("maybe Johnny Mac's... can't remember the name") and one-off parties. The stale-list complaint showed up again on r/steelers for Denver: "I saw some posts but all seem to be a couple years old. Wasn't sure if they were all that reliable anymore." X was quiet (Bills, Bears and Steelers bar check-ins, no stronger boring niche). Shipped Bills in Las Vegas (Bills at Packers Dec 13, Bears at Bills Dec 19) and Steelers in Denver (Steelers at Jaguars Dec 14, Ravens at Steelers Dec 20).
 
+2026-12-08: Staying in this niche. Tonight's best signal is an X post (Dec 8, from a South Carolina account), "I watched the New England @Patriots game at a Buffalo Bills bar on Sunday. Not my 1st time there. But Sunday desperately looking 👀 for a place to watch?" A Patriots fan went looking for a place to watch and ended up in a Bills bar, the same wrong-team-bar problem as the Dec 6 complaint. X and Reddit were otherwise quiet: no fresh crowdsourced team-bar threads from Dec 7-8, and no stronger boring niche. Shipped Bills in Chicago (Bills at Packers Dec 13, Bears at Bills Dec 19) and Packers in Tampa Bay (Bills at Packers Dec 13).
+
 ## Pages shipped
 | Date | Page | Listings |
 | --- | --- | --- |
@@ -47,6 +49,8 @@ Risks: no team logos; use team names descriptively only; bars change, so recheck
 | 2026-12-06 | nfl/packers-bars-las-vegas.html | 5 |
 | 2026-12-07 | nfl/bills-bars-las-vegas.html | 4 (The Standard Tavern listed without a website: its site showed a hosting-suspended page) |
 | 2026-12-07 | nfl/steelers-bars-denver.html | 4 |
+| 2026-12-08 | nfl/bills-bars-chicago.html | 4 (Lincoln Station, Delilah's, Rizzo's, Platform 47) |
+| 2026-12-08 | nfl/packers-bars-tampa.html | 3 (Four Green Fields Riverwalk, Varsity Club Clearwater, Jimmy's St. Petersburg) |
 
 Dropped during research (2026-11-26): The Ticket Sports Pub (listed as Dallas on SteelersBar.com, but it's in San Antonio); Woody's Tavern (closed).
 
@@ -101,6 +105,15 @@ Dropped or held back during research (2026-12-07):
 - Denver Steelers: Hofbrau (Westminster), Pitchers (Aurora; also on the Packers finder) and JJ Madwell's (Conifer): r/Denver 2026 list only. Tom's Watch Bar McGregor Square has a "Best Steelers Bar in Denver" SEO page but shows every game (general sports bar). Distant Fan says no official Steelers fan club is listed for Denver; it notes Bender's is "also listed by Steeler Nation of North Denver."
 - Next city ideas: Bears in Washington DC (Union Pub, X Dec 6), Steelers in Portland (X Dec 6), Bills in Chicago (Rizzo's by Wrigley, X Dec 6), Packers in West Palm Beach, Bills in Greenville SC, Las Vegas multi-team page.
 
+Dropped or held back during research (2026-12-08):
+- Chicago Bills: The Butcher's Tap, 3553 N Southport Ave (2nd Home Sports lists it for Bills games, but Distant Fan says it's "also listed by Ohio State Alumni Club of Chicago," and it isn't on the Bills chapter map). Martin's Corner (one Suumer listing for a Bears at Bills watch party, Dec 19). Distant Fan's Chicago Bills page doesn't list Lincoln Station, but Lincoln Station's own site says "Chicago Home of the Buffalo Bills & Sabres," and CBS Chicago and The 60614 covered its April 2026 reopening as the Buffalo Bills bar, so it's listed.
+- Tampa Bay Packers: The Getaway, 13090 Gandy Blvd N, St. Petersburg (on the Packers Everywhere finder, but its own site now describes it as a waterfront event space for weddings and parties). The Sail Pavilion, 333 S Franklin St, Tampa (on the finder and Watch Party Radar; the city recommended a new food-and-beverage operator for the Tampa Convention Center and The Sail on Sep 30, 2026; recheck). The Pub at Safety Harbor (on the finder, but search listings say it's closed on Sundays). Ferg's Sports Bar & Grill (on the Packers finder, but it's the Downtown St Petersburg Bills Backers home on the Bills Tampa Bay page). Bubba's 33 (chain, also an Alabama bar), Miller's Ale House (chain), Overtime Sports Bar (Clearwater), Ft Knox Redington, The Drunken Clam (St Pete Beach), Smokin' Oak (Lithia), The Sports Shack (Largo), The Sports Bar & Grill (St. Petersburg): on the finder, not cross-checked yet. Distant Fan lists the Clearwater Varsity Club twice under two names at the same address.
+- Bears in Washington DC (held, thin): only Union Pub (201 Massachusetts Ave NE; official home bar of DMV Bears Fans, whose 2026 schedule lists every Bears game there) and Ivy and Coney, Shaw (Bears/Lions). A search summary claimed Union Pub closed in May 2026, but unionpubdc.com and the DMV Bears Fans site both show current hours and 2026 watch parties. Jake's Tavern and the Commodore have only single Reddit mentions.
+- Packers in Wichita (held): three on the Packers Everywhere finder (Old Town Emerson Biggins, Quincy's, Side Pockets), but only Reddit mentions as a second source. Quincy's was reportedly closed briefly in October 2026 (plumbing) and reopened Oct 22.
+- Steelers in Portland (held, thin): A&L Sports Pub (5933 NE Glisan St; Steelers Alliance club home) is the only verified Steelers bar found.
+- Bears in Long Beach (held, thin): R Bar, downtown Long Beach (Reddit only; a fan posted in Oct 2026 that he's "trying to make a bears bar" there). The Slip Bar is in Redondo Beach.
+- Next city ideas: Packers in Tampa Bay extras (cross-check the finder-only bars above), Bears in Washington DC (needs a third bar), Packers in Wichita, Steelers in Portland, Bills in Greenville SC (Moretti's, Mauldin; the BillsFans SC chapter list names The Dapper Dog in Mauldin instead), Packers in West Palm Beach (CRU Lounge), Las Vegas multi-team page, multi-team Denver / San Francisco pages.
+
 ## Affiliate outreach (drafts, nothing sent)
 | Date | Program | Contact | Status |
 | --- | --- | --- | --- |
@@ -122,6 +135,7 @@ Dropped or held back during research (2026-12-07):
 | 2026-12-06 | Note | No new outreach drafts tonight (optional step skipped; no new program with a verified first-party partner email). Drafts still waiting on Kevin in Gmail: Fubo, Fanatics, SeatGeek, StubHub, BreakingT. | |
 | 2026-12-07 | Homage (Impact; NFL licensed apparel) | Only contact found is a staff address on ContactOut (a people-search site), not on homage.com. | Not drafted. Email not first-party. Apply through Impact after launch. |
 | 2026-12-07 | Note | No new outreach drafts tonight. Checked Gmail drafts: Fubo, Fanatics, SeatGeek, StubHub, BreakingT are still waiting on Kevin. | |
+| 2026-12-08 | Note | No new outreach drafts tonight (optional step skipped; no new program with a verified first-party partner email). Checked Gmail drafts: Fubo, Fanatics, SeatGeek, StubHub, BreakingT are still waiting on Kevin. | |
 
 ## Nightly scan signals
 - 2026-11-26 best signal: r/steelers, "Steelers Bars in the Dallas area?" (Sep 7, 2026). A new arrival asks where to watch; the answers are spread across Austin Avenue, SteelersBar.com (which gave a wrong Dallas listing), and the Steelers.com fan-club map. That gap is the directory's whole pitch. https://www.reddit.com/r/steelers/comments/1w9vnfl/steelers_bars_in_the_dallas_area/
@@ -172,3 +186,8 @@ Dropped or held back during research (2026-12-07):
   - X was quiet: "Union Pub Best Bears Bar in America" (DC, Dec 6, 2026) https://x.com/GregNosar/status/2129733448759644655 ; "the Steelers bar in Portland" (Dec 6, 2026) https://x.com/oshkosh2000/status/2129746276933894331 ; "At rizzo's across the street from wrigley field in Chicago. It is a buffalo bills bar" (Dec 6, 2026) https://x.com/JBDstarwars/status/2129716921931375088 . Generic "is there a list/directory" searches returned only off-niche or spam posts.
   - Stale-data proof: The Standard Tavern (Bills, northwest Las Vegas) is on 2025 and 2026 team-bar lists, but its website showed "Account Suspended" on Dec 7.
   - Competitor note: VegasChanges publishes a 2026/27 Las Vegas team-bar list (40+ bars, phone numbers, no sources).
+- 2026-12-08 best signal: X, @LowellCouncilor (profile location: South Carolina), Dec 8, 2026, 7:37 a.m. CT: "I watched the New England @Patriots game at a Buffalo Bills bar on Sunday. Not my 1st time there. But Sunday desperately looking 👀 for a place to watch? I see Buffalo Bills Flags inside and out everywhere.." (video attached; 40 views). A Patriots fan who went looking for a place to watch ended up in a Bills bar, which is the wrong-team-bar problem a checked list fixes. https://x.com/LowellCouncilor/status/2130295719873438192
+  - X: "so apparently phebe's is the only bengals bar in nyc" (Dec 7, 2026) https://x.com/nsd000/status/2130121158561292569 ; "I'm stoked to check out the Vikings bar in Encinitas after work Thursday for the game" (Dec 8, 2026) https://x.com/_jaldrete/status/2130393149654835562 ; "Same thing here a few weeks ago at a "Dolphins" bar/grill in Nashville. They changed the main TV channel on me." (Dec 6, 2026) https://x.com/NashvilleLuis/status/2129787557068108008
+  - Reddit: no new team-bar threads dated Dec 7-8 found. Older ones re-surfaced: r/GreenBayPackers, "Tampa Packer Bar" (about 2 months old), asks which bar Tampa/St. Pete fans use on Sunday https://www.reddit.com/r/GreenBayPackers/comments/1xczgtk/tampa_packer_bar/ ; r/ChicagoBearsNFL, "Unofficial bears bar Long Beach Ca" (Oct 22, 2026) https://www.reddit.com/r/ChicagoBearsNFL/comments/1xcgz28/unofficial_bears_bar_long_beach_ca/
+  - Reddit's JSON search and old.reddit still return 403 from the box; used web search and reddit.com thread pages.
+  - Upcoming hooks checked: Bills at Packers Sun Dec 13, 8:20 p.m. ET (NBC); Steelers at Jaguars Mon Dec 14, 8:15 p.m. ET (ESPN); Bears at Bills Sat Dec 19, 8:20 p.m. ET (CBS); Ravens at Steelers Sun Dec 20, 1 p.m. ET (CBS); Bears at Dolphins Sun Dec 13, 1 p.m. ET; Packers vs Dolphins Sun Dec 20; Christmas Day: Bills at Broncos, Packers at Bears.
